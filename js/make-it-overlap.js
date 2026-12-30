@@ -13,7 +13,8 @@ jQuery(document).ready(function ($) {
     function elodinSectionOverlapReset() {
         var element = $(this);
 
-        element.css('position', 'static');
+        // Keep absolutely positioned backgrounds contained within the section.
+        element.css('position', 'relative');
         element.css('transform', 'none');
         element.css('margin-bottom', '0');
 

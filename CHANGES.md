@@ -1,3 +1,8 @@
+## 1.7.7
+
+-   Fix the mobile overlap reset allowing background layers to cover earlier sections and hide hero images. Keep sections relatively positioned so background images and videos remain contained.
+-   Update the asset version so browsers load the corrected overlap script.
+
 ## 1.7.6
 
 -   Updating bundled ACF to 6.2.7
